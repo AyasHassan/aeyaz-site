@@ -4,6 +4,20 @@
     "content/categories/celebrities.json",
     "content/categories/sports.json"
   ],
+  "more_credits": [
+    {
+      "role": "Director / Director of Photography",
+      "name": "Aeyaz"
+    },
+    {
+      "role": "Editor",
+      "name": "LalKrishnan Achutham"
+    },
+    {
+      "role": "Colourist",
+      "name": "Josh Borrill"
+    }
+  ],
   "frames": [
     "/images/Faces - Saudi National Day/faces-snd-01.jpg",
     "/images/Faces - Saudi National Day/faces-snd-18.jpg",
@@ -16,9 +30,6 @@
   ],
   "client": "Faces",
   "production_house": "XO Productions",
-  "dop": "Aeyaz",
-  "editor": "LalKrishnan Achutham",
-  "colourist": "Josh Borrill",
   "stills": [
     "/images/Faces - Saudi National Day/faces-snd-01.jpg",
     "/images/Faces - Saudi National Day/faces-snd-02.jpg",
