@@ -1,0 +1,88 @@
+{
+  "title": "Pepsi - Treats",
+  "visible": true,
+  "categories": [
+    "content/categories/food.json"
+  ],
+  "frames": [
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-01-17).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-17-21).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-27-23).jpg"
+  ],
+  "videos": [
+    "https://vimeo.com/1252753266"
+  ],
+  "client": "Pepsi",
+  "agency": "Havas Middle East",
+  "production_house": "The Moon Shot Films",
+  "dop": "Aeyaz",
+  "producer": "Farha Moon",
+  "editor": "Salim Habr",
+  "colourist": "Josh Borrill",
+  "more_credits": [
+    {
+      "role": "Creative",
+      "name": "Omar Zakaria"
+    },
+    {
+      "role": "Agency Producer",
+      "name": "Yosra AlHarouni"
+    },
+    {
+      "role": "Assistant Director",
+      "name": "Chady Asfour"
+    },
+    {
+      "role": "Production Manager",
+      "name": "Azima Moon"
+    },
+    {
+      "role": "Art Director",
+      "name": "Naya Novikova"
+    },
+    {
+      "role": "Gaffer",
+      "name": "Sohail Iftikar"
+    },
+    {
+      "role": "Grip",
+      "name": "Remon Awny"
+    },
+    {
+      "role": "Wardrobe",
+      "name": "Mariam Alusman"
+    },
+    {
+      "role": "Hair & Make-up",
+      "name": "Renee Kastoun"
+    }
+  ],
+  "stills": [
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-07-21).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-11-12).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-12-15).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-13-05).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-13-24).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-14-11).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-14-20).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-15-08).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-15-16).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-16-07).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-16-22).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-17-07).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-18-20).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-19-21).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-21-04).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-23-04).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-25-18).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-26-04).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-26-16).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-27-05).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-29-05).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-31-19).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-32-19).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-33-10).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-33-23).jpg",
+    "/images/Pepsi - Treats/Pepsi - Treats (0-00-37-15).jpg"
+  ]
+}
